@@ -9,6 +9,14 @@
   },
   {
     "id": 2,
+    "title": "LearnX Platform",
+    "technology": "React.js, Vite, Tailwind CSS, Framer Motion",
+    "description": "Developed the frontend of LearnX, a modern EdTech learning platform built with React, Vite, and Tailwind CSS. Features include course management, progress tracking, certificate visualization, advanced search and filtering, dark mode, and a fully responsive student dashboard designed to enhance the online learning experience.",
+    "github": "https://github.com/abdullah-CS-2026/learnx-platform",
+    "toolsUsed": ["Git", "GitHub", "VS Code"]
+  },
+  {
+    "id": 3,
     "title": "Quiz App",
     "technology": "React.js, Bootstrap, Node.js, Express.js",
     "description": "A quiz application with 10 multiple choice questions. Users receive immediate feedback upon selecting an answer, and the quiz resets after submission.",
@@ -16,21 +24,16 @@
     "toolsUsed": ["Git", "GitHub", "VS Code"]
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "AI Lead Generation",
     "technology": "React.js, Tailwind CSS, Framer Motion",
     "description": "Built the frontend of an AI Lead Generation landing page. Designed a modern, fully responsive user interface with smooth animations, service showcases, portfolio sections, client testimonials, and contact forms to enhance user engagement and support lead generation.",
     "github": "https://github.com/abdullah-CS-2026/ai-lead-generation",
     "liveDemo": "https://ai-lead-generation-ten.vercel.app",
-    "toolsUsed": [
-      "Git",
-      "GitHub",
-      "VS Code"
-    ]
+    "toolsUsed": ["Git", "GitHub", "VS Code"]
   },
-  
   {
-    "id": 4,
+    "id": 5,
     "title": "Blood Donor System",
     "technology": "HTML, CSS, Firebase, Node.js",
     "description": "A web-based Blood Donor Management System that connects blood donors with patients in need. It allows users to register as donors, search for available blood groups, and manage donation records in real time using Firebase authentication and database.",
@@ -38,7 +41,7 @@
     "toolsUsed": ["Git", "GitHub", "VS Code", "Postman"]
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Parking System",
     "technology": "C++",
     "description": "A parking management system with fixed pricing for motorcycles, cars, and trucks. Parking spots become available again automatically when a vehicle leaves.",

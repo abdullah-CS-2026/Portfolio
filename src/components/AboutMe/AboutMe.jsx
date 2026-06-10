@@ -29,7 +29,7 @@ export function AboutMe() {
           <div><strong>Name:</strong> Muhammad Abdullah</div>
           <div><strong>Age:</strong> 23 Years</div>
           <div><strong>Email:</strong> iamabdullah536@gmail.com</div>
-          <div><strong>Address:</strong> Sargodha</div>
+          <div><strong>Address:</strong> Lahore</div>
         </div>
 
         <button className="download-btn">
