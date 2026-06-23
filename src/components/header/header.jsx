@@ -17,7 +17,7 @@ export const Header = ({ onContactClick })=> {
         <li><a href="#Contact">Get In Touch</a></li>
       </ul>
       <div className="header-actions">
-        <ThemeToggle />
+        
         <button className="contact-button" onClick={onContactClick}>Contact <FontAwesomeIcon icon={faArrowRight}/> </button>
       </div>
     </nav>
