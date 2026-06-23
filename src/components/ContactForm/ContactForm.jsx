@@ -2,6 +2,30 @@ import React, { useState } from 'react';
 import './ContactForm.css';
 import { LoadingSpinner } from '../LoadingSpinner/LoadingSpinner';
 
+import emailjs from "@emailjs/browser";
+
+const sendEmail = async () => {
+  try {
+    await emailjs.send(
+      "service_ozfw6ri",
+      "template_2dhszfzs",
+      {
+        name: formData.name,
+        email: formData.email,
+        subject: formData.subject,
+        message: formData.message
+      },
+      "rxRcVOzeCp31Vhez6"
+    );
+
+    alert("Message sent successfully");
+  } catch (error) {
+    console.error(error);
+    alert("Failed to send message");
+  }
+};
+
+
 export const ContactForm = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -20,6 +44,7 @@ export const ContactForm = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+  await sendEmail();
     setLoading(true);
     setError('');
     
