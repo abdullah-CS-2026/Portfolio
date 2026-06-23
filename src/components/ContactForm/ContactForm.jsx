@@ -31,6 +31,9 @@ export const ContactForm = () => {
     setError("");
 
     try {
+      console.log("SERVICE:", import.meta.env.VITE_EMAILJS_SERVICE_ID);
+console.log("TEMPLATE:", import.meta.env.VITE_EMAILJS_TEMPLATE_ID);
+console.log("PUBLIC:", import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
       await emailjs.send(
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
@@ -43,9 +46,9 @@ export const ContactForm = () => {
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
 
-      console.log(import.meta.env.VITE_EMAILJS_SERVICE_ID);
-console.log(import.meta.env.VITE_EMAILJS_TEMPLATE_ID);
-console.log(import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
+//       console.log(import.meta.env.VITE_EMAILJS_SERVICE_ID);
+// console.log(import.meta.env.VITE_EMAILJS_TEMPLATE_ID);
+// console.log(import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
       console.log("Form Data:", formData);
 
       setSubmitted(true);
@@ -61,8 +64,10 @@ console.log(import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
         setSubmitted(false);
       }, 4000);
     } catch (err) {
-      console.error("EmailJS Error:", err);
-      setError("Failed to send message. Please try again.");
+  console.error("FULL ERROR:", err);
+  console.error("STATUS:", err?.status);
+  console.error("TEXT:", err?.text);
+  setError("Failed to send message. Please try again.");
     } finally {
       setLoading(false);
     }
