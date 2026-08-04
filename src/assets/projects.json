@@ -1,50 +1,61 @@
 [
   {
     "id": 1,
-    "title": "AI Powered Contractor-Customer Bidding Platform",
-    "technology": "MERN Stack + AI",
-    "description": "An AI-powered contractor-customer bidding platform where customers can post projects and contractors can submit proposals. The system includes AI assistance to generate 2D floor plan models for customers, helping visualize construction and renovation designs before execution.",
-    "github": "https://github.com/abdullah-CS-2026/Final_Year_Project",
-    "toolsUsed": ["Git", "GitHub", "VS Code", "Postman", "Playwright"]
+    "title": "E-Commerce Platform",
+    "technology": "MERN Stack, React.js, Redux Toolkit, Tailwind CSS",
+    "description": "Developed a full-stack e-commerce platform featuring JWT authentication, role-based authorization, protected routes, a responsive admin dashboard, Redux Toolkit for cart and wishlist management, Cloudinary image uploads, server-side pagination, debounced search, skeleton loaders, and React Error Boundaries to deliver a scalable and production-ready shopping experience.",
+    "github": "https://github.com/abdullah-CS-2026/ecommerce",
+    "liveDemo": "https://ecommerce-indol-nine-73.vercel.app/",
+    "toolsUsed": ["Git", "GitHub", "VS Code", "Postman", "Cloudinary"]
   },
   {
     "id": 2,
+    "title": "AI Powered Contractor-Customer Bidding Platform",
+    "technology": "MERN Stack + AI",
+    "description": "An AI-powered contractor-customer bidding platform where customers can post construction projects and contractors submit competitive proposals. The platform includes an AI-powered 2D floor plan generator that helps customers visualize construction and renovation layouts before project execution.",
+    "github": "https://github.com/abdullah-CS-2026/Final_Year_Project",
+    "liveDemo": "https://house-bidding-estimator.vercel.app/",
+    "toolsUsed": ["Git", "GitHub", "VS Code", "Postman", "Playwright"]
+  },
+  {
+    "id": 3,
     "title": "LearnX Platform",
     "technology": "React.js, Vite, Tailwind CSS, Framer Motion",
     "description": "Developed the frontend of LearnX, a modern EdTech learning platform built with React, Vite, and Tailwind CSS. Features include course management, progress tracking, certificate visualization, advanced search and filtering, dark mode, and a fully responsive student dashboard designed to enhance the online learning experience.",
     "github": "https://github.com/abdullah-CS-2026/learnx-platform",
-    "toolsUsed": ["Git", "GitHub", "VS Code"]
-  },
-  {
-    "id": 3,
-    "title": "Quiz App",
-    "technology": "React.js, Bootstrap, Node.js, Express.js",
-    "description": "A quiz application with 10 multiple choice questions. Users receive immediate feedback upon selecting an answer, and the quiz resets after submission.",
-    "github": "https://github.com/abdullah-CS-2026/Quiz-App-",
+    "liveDemo": "https://learnx-platform-xi.vercel.app//",
     "toolsUsed": ["Git", "GitHub", "VS Code"]
   },
   {
     "id": 4,
+    "title": "Quiz App",
+    "technology": "React.js, Bootstrap, Node.js, Express.js",
+    "description": "A quiz application with 10 multiple-choice questions that provides instant feedback after each answer selection and automatically resets after quiz completion.",
+    "github": "https://github.com/abdullah-CS-2026/Quiz-App-",
+    "toolsUsed": ["Git", "GitHub", "VS Code"]
+  },
+  {
+    "id": 5,
     "title": "AI Lead Generation",
     "technology": "React.js, Tailwind CSS, Framer Motion",
-    "description": "Built the frontend of an AI Lead Generation landing page. Designed a modern, fully responsive user interface with smooth animations, service showcases, portfolio sections, client testimonials, and contact forms to enhance user engagement and support lead generation.",
+    "description": "Built the frontend of an AI Lead Generation landing page with a modern responsive interface, smooth animations, service showcases, portfolio sections, testimonials, and contact forms to maximize user engagement and lead conversion.",
     "github": "https://github.com/abdullah-CS-2026/ai-lead-generation",
     "liveDemo": "https://ai-lead-generation-ten.vercel.app",
     "toolsUsed": ["Git", "GitHub", "VS Code"]
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Blood Donor System",
     "technology": "HTML, CSS, Firebase, Node.js",
-    "description": "A web-based Blood Donor Management System that connects blood donors with patients in need. It allows users to register as donors, search for available blood groups, and manage donation records in real time using Firebase authentication and database.",
+    "description": "Developed a web-based Blood Donor Management System that connects donors with patients, allowing users to register, search blood groups, and manage donation records in real time using Firebase Authentication and Firestore.",
     "github": "https://github.com/abdullah-CS-2026/blood-donor-system",
     "toolsUsed": ["Git", "GitHub", "VS Code", "Postman"]
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Parking System",
     "technology": "C++",
-    "description": "A parking management system with fixed pricing for motorcycles, cars, and trucks. Parking spots become available again automatically when a vehicle leaves.",
+    "description": "Developed a console-based parking management system that manages vehicle entry and exit, calculates parking charges for different vehicle types, and automatically updates parking space availability.",
     "github": "https://github.com/abdullah-CS-2026/Parking_Project-C-",
     "toolsUsed": ["Git", "GitHub", "VS Code", "TestRail"]
   }
