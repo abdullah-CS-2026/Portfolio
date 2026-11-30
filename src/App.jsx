@@ -1,7 +1,6 @@
 
 import { useState } from "react"
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
-import { AboutMe } from "./components/AboutMe/AboutMe"
 import { ContactForm } from "./components/ContactForm/ContactForm"
 import { Footer } from "./components/Footer/Footer"
 import { Header } from "./components/header/header"
@@ -12,6 +11,9 @@ import { ContactPage } from "./components/ContactPage/ContactPage"
 import { NotFound } from "./components/NotFound/NotFound"
 import { ErrorBoundary } from "./components/ErrorBoundary/ErrorBoundary"
 import { ThemeProvider } from "./context/ThemeContext"
+import { AboutMe } from "./components/AboutMe/AboutMe"
+import Chatbot from "./components/chatbot/Chatbot"  
+
 
 function HomePage({ onContactClick }) {
   return (
@@ -21,7 +23,7 @@ function HomePage({ onContactClick }) {
       <AboutMe/>
       <SkillsExperience/>
       <Projects/>
-      
+      <Chatbot />
       <ContactForm/>
       <Footer/>
     </>
@@ -59,6 +61,7 @@ function App() {
             <Route path="/contact" element={<ContactPage onBackClick={goToHome} />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+            <Chatbot />
         </Router>
       </ThemeProvider>
     </ErrorBoundary>
